@@ -21,7 +21,7 @@ def generate_noise(noise, samples):
     a1 = np.random.randint(0, 101)
     a2 = np.random.randint(0, 101)
 
-    noise = a1 * noise1 + (100 - a1) * (a2 * noise2 + (100 - a2) * noise3)
+    noise = a1 * noise1 + (100 - a1) * (a2 * noise2 + (100 - a2) * noise3) / 100
 
     return noise / 100
 
